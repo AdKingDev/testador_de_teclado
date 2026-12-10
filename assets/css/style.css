@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
+}
+
+.teclas, .status {
+    font-size: 3em;
+    font-weight: 900;
+    font-style: oblique;
+
+    text-shadow: 2px 2px 3px #000000a1;
+    color: rgb(136, 136, 199);
+    -webkit-text-stroke: 2px #000;
+}
